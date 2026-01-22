@@ -199,7 +199,7 @@ body {
     color: #f9c74f;
 }
 
-/* Newsletter */
+
 .newsletter {
     display: flex;
     margin-top: 10px;
@@ -226,23 +226,6 @@ body {
     background: #f9844a;
 }
 
-/* Social Icons */
-.social-icons {
-    margin-top: 15px;
-}
-
-.social-icons a {
-    color: #fff;
-    margin-right: 10px;
-    font-size: 18px;
-    transition: 0.3s;
-}
-
-.social-icons a:hover {
-    color: #f9c74f;
-}
-
-/* Bottom */
 .footer-bottom {
     text-align: center;
     margin-top: 30px;
